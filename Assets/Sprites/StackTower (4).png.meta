@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: b6754c2d3ac299148bda74ab0f98c94a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5459699657503886509
+    second: StackTower (4)_0
+  - first:
+      213: -1287207560543431683
+    second: StackTower (4)_1
+  - first:
+      213: 4901841852582315529
+    second: StackTower (4)_2
+  - first:
+      213: 1248016005125857800
+    second: StackTower (4)_3
+  - first:
+      213: -1888613413941004017
+    second: StackTower (4)_4
+  - first:
+      213: 2178423136856181629
+    second: StackTower (4)_5
+  - first:
+      213: -3896074695068311940
+    second: StackTower (4)_6
+  - first:
+      213: -5238347508197104754
+    second: StackTower (4)_7
+  - first:
+      213: 2032370476006796179
+    second: StackTower (4)_8
+  - first:
+      213: 8635295966785393336
+    second: StackTower (4)_9
+  - first:
+      213: 5039721250416244795
+    second: StackTower (4)_10
+  - first:
+      213: -1556569522250694290
+    second: StackTower (4)_11
+  - first:
+      213: -8543749450117243196
+    second: StackTower (4)_12
+  - first:
+      213: -2686875016059023718
+    second: StackTower (4)_13
+  - first:
+      213: 126965443968893064
+    second: StackTower (4)_14
+  - first:
+      213: -8320822918553148892
+    second: StackTower (4)_15
+  - first:
+      213: -2100655851995794
+    second: StackTower (4)_16
+  - first:
+      213: -2279265192021653364
+    second: StackTower (4)_17
+  - first:
+      213: 5846263712470848599
+    second: StackTower (4)_18
+  - first:
+      213: 4533042157714507907
+    second: StackTower (4)_19
+  - first:
+      213: 5325946718460784538
+    second: StackTower (4)_20
+  - first:
+      213: -5809397025808283006
+    second: StackTower (4)_21
+  - first:
+      213: -3995501670900193952
+    second: StackTower (4)_22
+  - first:
+      213: 2414749982589621478
+    second: StackTower (4)_23
+  - first:
+      213: 6282046195301473829
+    second: StackTower (4)_24
+  - first:
+      213: 8725807178574779770
+    second: StackTower (4)_25
+  - first:
+      213: -5784550123846507665
+    second: StackTower (4)_26
+  - first:
+      213: -3194872396263815143
+    second: StackTower (4)_27
+  - first:
+      213: -6410773154623526349
+    second: StackTower (4)_28
+  - first:
+      213: -2966083824213536507
+    second: StackTower (4)_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: StackTower (4)_0
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1437
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac47d969efb4cb40800000000000000
+      internalID: 5459699657503886509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_1
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1329
+        width: 678
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df39c992b8be22ee0800000000000000
+      internalID: -1287207560543431683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_2
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1444
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906cf40a137d60440800000000000000
+      internalID: 4901841852582315529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_3
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1323
+        width: 55
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8026783c1f7d15110800000000000000
+      internalID: 1248016005125857800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_4
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1073
+        width: 344
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0932083b1c4ac5e0800000000000000
+      internalID: -1888613413941004017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_5
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 1071
+        width: 346
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b0eca1d405b3e10800000000000000
+      internalID: 2178423136856181629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_6
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1002
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e901605bc5ee9c0800000000000000
+      internalID: -3896074695068311940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_7
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 999
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83ebdbf1b6ad47b0800000000000000
+      internalID: -5238347508197104754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_8
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 990
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b60621e2e643c10800000000000000
+      internalID: 2032370476006796179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_9
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 829
+        width: 151
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b25b961eebb6d770800000000000000
+      internalID: 8635295966785393336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_10
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1002
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b383c0296cfa0f540800000000000000
+      internalID: 5039721250416244795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_11
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 822
+        width: 457
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e614c0e3444f56ae0800000000000000
+      internalID: -1556569522250694290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_12
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 987
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce92df44218e6980800000000000000
+      internalID: -8543749450117243196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_13
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 924
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e0ee7986d46bad0800000000000000
+      internalID: -2686875016059023718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_14
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 595
+        width: 483
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880048a066213c100800000000000000
+      internalID: 126965443968893064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_15
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 747
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422e5b424af768c80800000000000000
+      internalID: -8320822918553148892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_16
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 603
+        width: 158
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d7522f67988fff0800000000000000
+      internalID: -2100655851995794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_17
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 361
+        width: 500
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8803a8426c6e50e0800000000000000
+      internalID: -2279265192021653364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_18
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 556
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754d4152fd9122150800000000000000
+      internalID: 5846263712470848599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_19
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 552
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388817a43d998ee30800000000000000
+      internalID: 4533042157714507907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_20
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 557
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f2386825099e940800000000000000
+      internalID: 5325946718460784538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_21
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 547
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a8c7d3f20e06fa0800000000000000
+      internalID: -5809397025808283006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_22
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 532
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065a38e36602d88c0800000000000000
+      internalID: -3995501670900193952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_23
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 556
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e492a5b05ae28120800000000000000
+      internalID: 2414749982589621478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_24
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 540
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ed98d1bbf4e2750800000000000000
+      internalID: 6282046195301473829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_25
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 371
+        width: 150
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75d089c56b481970800000000000000
+      internalID: 8725807178574779770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_26
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 496
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63efaa6f4629bfa0800000000000000
+      internalID: -5784550123846507665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_27
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 480
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9188ef59b7889a3d0800000000000000
+      internalID: -3194872396263815143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_28
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 431
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33aed0718cb5807a0800000000000000
+      internalID: -6410773154623526349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StackTower (4)_29
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 376
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50158b31a7a56d6d0800000000000000
+      internalID: -2966083824213536507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      StackTower (4)_0: 5459699657503886509
+      StackTower (4)_1: -1287207560543431683
+      StackTower (4)_10: 5039721250416244795
+      StackTower (4)_11: -1556569522250694290
+      StackTower (4)_12: -8543749450117243196
+      StackTower (4)_13: -2686875016059023718
+      StackTower (4)_14: 126965443968893064
+      StackTower (4)_15: -8320822918553148892
+      StackTower (4)_16: -2100655851995794
+      StackTower (4)_17: -2279265192021653364
+      StackTower (4)_18: 5846263712470848599
+      StackTower (4)_19: 4533042157714507907
+      StackTower (4)_2: 4901841852582315529
+      StackTower (4)_20: 5325946718460784538
+      StackTower (4)_21: -5809397025808283006
+      StackTower (4)_22: -3995501670900193952
+      StackTower (4)_23: 2414749982589621478
+      StackTower (4)_24: 6282046195301473829
+      StackTower (4)_25: 8725807178574779770
+      StackTower (4)_26: -5784550123846507665
+      StackTower (4)_27: -3194872396263815143
+      StackTower (4)_28: -6410773154623526349
+      StackTower (4)_29: -2966083824213536507
+      StackTower (4)_3: 1248016005125857800
+      StackTower (4)_4: -1888613413941004017
+      StackTower (4)_5: 2178423136856181629
+      StackTower (4)_6: -3896074695068311940
+      StackTower (4)_7: -5238347508197104754
+      StackTower (4)_8: 2032370476006796179
+      StackTower (4)_9: 8635295966785393336
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
